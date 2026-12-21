@@ -1,0 +1,65 @@
+{
+  "project_title": "The Beauty of Trichy",
+  "location": "Tiruchirappalli, Tamil Nadu, India",
+  "generation_settings": {
+    "number_of_images": 3,
+    "generate_as_separate_images": true,
+    "aspect_ratio": "16:9",
+    "resolution": "3840x2160",
+    "quality": "Ultra-realistic 4K",
+    "colour_style": "Natural and realistic",
+    "composition": "Cinematic, breathtaking, landmark-focused",
+    "people": "Absolutely none"
+  },
+  "images": [
+    {
+      "image_number": 1,
+      "title": "The Twin Rivers of Trichy",
+      "location": "Cauvery and Kollidam rivers, Tiruchirappalli, Tamil Nadu, India",
+      "prompt": "Create a breathtaking ultra-realistic 4K aerial photograph showing both the Cauvery River and Kollidam River in Tiruchirappalli, Tamil Nadu, from a high-altitude top-down oblique drone perspective. Clearly showcase the two magnificent river channels flowing through the landscape, with Srirangam island and lush green vegetation visible between them. Capture the natural river patterns, broad water surfaces, sandbanks, river islands, green agricultural surroundings and the geographical beauty of the Cauvery river system. Bright clear daytime with sunlight sparkling on the water and realistic natural reflections. Compose the image as a spectacular geographical landscape photograph that highlights the distinctive relationship between Cauvery and Kollidam. Preserve authentic Tamil Nadu scenery and realistic geographical details.",
+      "camera": "High-altitude drone, top-angle aerial landscape photography",
+      "lighting": "Bright natural daytime sunlight",
+      "colour_palette": [
+        "river blue",
+        "earthy greens",
+        "sandy beige",
+        "sky blue"
+      ],
+      "style": "Photorealistic premium travel photography",
+      "negative_prompt": "People, crowds, boats, traffic, artificial structures, excessive buildings, pollution, oversaturated colours, distorted geography, imaginary river channels, text, watermark, illustration, cartoon."
+    },
+    {
+      "image_number": 2,
+      "title": "The Majestic Rockfort of Trichy",
+      "location": "Rockfort, Tiruchirappalli, Tamil Nadu, India",
+      "prompt": "Create a magnificent, ultra-realistic 4K landscape photograph of the iconic Rockfort Temple in Trichy, captured from its most visually impressive side-front three-quarter angle. Showcase the enormous ancient natural rock hill rising dramatically above the surrounding landscape, with the historic Ucchi Pillayar Temple beautifully visible at the summit. Highlight the distinctive rocky formations, ancient stone steps, traditional Dravidian temple structures and the remarkable silhouette of the hill against an expansive clear blue sky. Use a slightly elevated wide-angle camera position to capture the full grandeur and proportions of the rock formation. Beautiful late-afternoon sunlight should illuminate the rugged rock textures and temple architecture with natural warm tones. Keep the surrounding city subtle so that the Rockfort remains the undisputed centrepiece. Create a composition worthy of a premium Tamil Nadu tourism campaign.",
+      "camera": "Wide-angle cinematic side-front three-quarter perspective",
+      "lighting": "Natural golden-hour sunlight",
+      "colour_palette": [
+        "warm granite brown",
+        "natural earthy tones",
+        "green",
+        "clear sky blue"
+      ],
+      "style": "Ultra-realistic architectural and heritage photography",
+      "negative_prompt": "Crowds, people, vehicles, traffic, foreground obstructions, exaggerated rock formations, incorrect temple architecture, artificial colours, excessive haze, text, watermark, cartoon."
+    },
+    {
+      "image_number": 3,
+      "title": "The Towering Glory of Srirangam",
+      "location": "Sri Ranganathaswamy Temple, Srirangam, Tiruchirappalli, Tamil Nadu, India",
+      "prompt": "Create a spectacular ultra-realistic 4K panoramic photograph of the world-famous Sri Ranganathaswamy Temple in Srirangam, Trichy, Tamil Nadu. Capture the magnificent temple complex from an elevated aerial three-quarter angle, ensuring that the iconic towering Rajagopuram and multiple beautiful temple gopurams are clearly visible together in the same composition. Showcase the impressive Dravidian architecture, intricate sculptural details, colourful traditional temple towers, multiple concentric temple structures and the vast architectural grandeur of this historic sacred destination. Use a beautiful clear daytime sky with soft natural sunlight illuminating the colourful towers and highlighting every architectural detail. Frame the composition to emphasize the height, scale and symmetry of the main temple towers, creating a breathtaking panoramic view. Maintain authentic temple colours and architectural proportions. The temple towers must dominate the photograph and remain the primary visual attraction.",
+      "camera": "Elevated aerial panoramic three-quarter view",
+      "lighting": "Soft natural morning sunlight",
+      "colour_palette": [
+        "authentic temple colours",
+        "earthy tones",
+        "natural pastel sky",
+        "warm sunlight"
+      ],
+      "style": "Premium photorealistic South Indian heritage photography",
+      "negative_prompt": "Crowds, devotees, people, queues, vehicles, distorted gopurams, incorrect temple structures, artificial towers, excessive saturation, text, watermark, cartoon, illustration."
+    }
+  ],
+  "common_instruction": "Generate each prompt as a separate image. The landmarks must be the heroes of the images, with absolutely no crowds. Prioritize geographical and architectural authenticity, natural colours, clear details and breathtaking compositions."
+}
